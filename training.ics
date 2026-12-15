@@ -1,0 +1,442 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sport//Trainingsplan//DE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Training
+BEGIN:VEVENT
+UID:fussball-fitness-20261217@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:🏋️ Beine + Sprungkraft
+DESCRIPTION:GYM A: BEINE + SPRUNGKRAFT (ca. 65 min)\nAufwärmen: 5 min Ra
+ d + Mobility\n1. Box Jumps 3x5 (90 s)\n2. Kniebeuge Langhantel 3x5 (2-3 m
+ in)\n3. Rumänisches Kreuzheben 3x8 (2 min)\n4. Bulgarian Split Squat 3x8
+  je Bein (90 s)\n5. Nordic Hamstring Curl 3x4-6 (2 min)\n6. Copenhagen Pl
+ ank 3x20 s je Seite\n7. Wadenheben einbeinig 3x12\nDanach 10 min locker a
+ uslaufen.\n\nVor jeder Einheit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3
+  Wdh. im Tank lassen.\nDetails: https://claude.ai/artifact/J5BJeTgbP3gMuL
+ UaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20261218@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🏃 Grundlage 2x20' + 🏋️ Oberkörper/Rumpf
+DESCRIPTION:LAUF A: GRUNDLAGE (Trainer)\n2x20 min\, dazwischen 5 min gehe
+ n. Puls 126-144 halten\, Tempo egal\, Gehpausen erlaubt.\n\nDANACH:\nGYM 
+ B: OBERKÖRPER + RUMPF (ca. 50 min)\n1. Bankdrücken 3x6-8 (2 min)\n2. Kl
+ immzüge oder Latzug 3x6-8 (2 min)\n3. Schulterdrücken stehend KH 3x8\n4
+ . Rudern einarmig KH 3x10 je Arm\n5. Dips 3x8-10\n6. Face Pulls 3x15\n7. 
+ Pallof Press 3x10 je Seite\n8. Hängendes Knieheben 3x10\n\nVor jeder Ein
+ heit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDet
+ ails: https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20261219@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:⏱️ Fitnesstest
+DESCRIPTION:FITNESSTEST\nYo-Yo Intermittent Recovery Level 1 (App) oder C
+ ooper-Test (12 min max. Distanz). Ergebnis notieren.\n\nVor jeder Einheit
+  10 min Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDetails
+ : https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20261220@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🏋️ Ganzkörper + Athletik
+DESCRIPTION:GYM C: GANZKÖRPER + ATHLETIK (ca. 55 min)\nAufwärmen: 5 min
+  Rudergerät\n1. Skater Bounds 3x5 je Seite\n2. Holzhacken explosiv am Ka
+ belzug 3x5 je Seite\n3. Kreuzheben (Trap Bar\, sonst Langhantel) 3x4 (2-3
+  min)\n4. Step-ups mit KH 3x8 je Bein\n5. Hip Thrust 3x10\n6. Liegestütz
+ e + Kabelrudern Supersatz 3x10+10\n7. Farmer's Walk 3x30 m\n8. Copenhagen
+  Plank 2x20 s je Seite\n\nVor jeder Einheit 10 min Aufwärmen (FIFA 11+).
+  Gewicht: 2-3 Wdh. im Tank lassen.\nDetails: https://claude.ai/artifact/J
+ 5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20261221@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:🏋️ Beine + Sprungkraft
+DESCRIPTION:GYM A: BEINE + SPRUNGKRAFT (ca. 65 min)\nAufwärmen: 5 min Ra
+ d + Mobility\n1. Box Jumps 3x5 (90 s)\n2. Kniebeuge Langhantel 3x5 (2-3 m
+ in)\n3. Rumänisches Kreuzheben 3x8 (2 min)\n4. Bulgarian Split Squat 3x8
+  je Bein (90 s)\n5. Nordic Hamstring Curl 3x4-6 (2 min)\n6. Copenhagen Pl
+ ank 3x20 s je Seite\n7. Wadenheben einbeinig 3x12\nDanach 10 min locker a
+ uslaufen.\n\nVor jeder Einheit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3
+  Wdh. im Tank lassen.\nDetails: https://claude.ai/artifact/J5BJeTgbP3gMuL
+ UaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20261222@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:🏃 Tempowechsel 6x + 🏋️ Oberkörper/Rumpf
+DESCRIPTION:LAUF B: TEMPOWECHSEL (Trainer)\n10 min einlaufen\, 6x (3 min 
+ Traben Puls 126-144 + 60 s schnell 13-14 km/h)\, 5 min auslaufen.\n\nDANA
+ CH:\nGYM B: OBERKÖRPER + RUMPF (ca. 50 min)\n1. Bankdrücken 3x6-8 (2 mi
+ n)\n2. Klimmzüge oder Latzug 3x6-8 (2 min)\n3. Schulterdrücken stehend 
+ KH 3x8\n4. Rudern einarmig KH 3x10 je Arm\n5. Dips 3x8-10\n6. Face Pulls 
+ 3x15\n7. Pallof Press 3x10 je Seite\n8. Hängendes Knieheben 3x10\n\nVor 
+ jeder Einheit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank las
+ sen.\nDetails: https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20261224@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:🏃 Intervalle + Sprints
+DESCRIPTION:LAUF C: INTERVALLE + SPRINTS (Trainer\, draußen!)\nAufwärme
+ n + 3 Steigerungen\, 8x (20 s schnell + 40 s gehen)\, 3-5 min Pause\, 6x 
+ 25 m Sprint mit 60 s Pause\, 5 min auslaufen.\n\nVor jeder Einheit 10 min
+  Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDetails: https
+ ://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20261225@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🏋️ Ganzkörper + Athletik
+DESCRIPTION:GYM C: GANZKÖRPER + ATHLETIK (ca. 55 min)\nAufwärmen: 5 min
+  Rudergerät\n1. Skater Bounds 3x5 je Seite\n2. Holzhacken explosiv am Ka
+ belzug 3x5 je Seite\n3. Kreuzheben (Trap Bar\, sonst Langhantel) 3x4 (2-3
+  min)\n4. Step-ups mit KH 3x8 je Bein\n5. Hip Thrust 3x10\n6. Liegestütz
+ e + Kabelrudern Supersatz 3x10+10\n7. Farmer's Walk 3x30 m\n8. Copenhagen
+  Plank 2x20 s je Seite\n\nVor jeder Einheit 10 min Aufwärmen (FIFA 11+).
+  Gewicht: 2-3 Wdh. im Tank lassen.\nDetails: https://claude.ai/artifact/J
+ 5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20261227@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🏃 Grundlage 2x20' locker
+DESCRIPTION:LAUF A: GRUNDLAGE (Trainer)\n2x20 min\, dazwischen 5 min gehe
+ n. Puls 126-144 halten\, Tempo egal\, Gehpausen erlaubt.\n\nVor jeder Ein
+ heit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDet
+ ails: https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20261228@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🏋️ Beine + Sprungkraft
+DESCRIPTION:GYM A: BEINE + SPRUNGKRAFT (ca. 65 min)\nAufwärmen: 5 min Ra
+ d + Mobility\n1. Box Jumps 3x5 (90 s)\n2. Kniebeuge Langhantel 4x5 (2-3 m
+ in)\n3. Rumänisches Kreuzheben 3x8 (2 min)\n4. Bulgarian Split Squat 3x8
+  je Bein (90 s)\n5. Nordic Hamstring Curl 3x4-6 (2 min)\n6. Copenhagen Pl
+ ank 3x20 s je Seite\n7. Wadenheben einbeinig 3x12\nDanach 10 min locker a
+ uslaufen.\n\nVor jeder Einheit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3
+  Wdh. im Tank lassen.\nDetails: https://claude.ai/artifact/J5BJeTgbP3gMuL
+ UaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20261229@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:🏃 Tempowechsel 8x + 🏋️ Oberkörper/Rumpf
+DESCRIPTION:LAUF B: TEMPOWECHSEL (Trainer)\n10 min einlaufen\, 8x (3 min 
+ Traben Puls 126-144 + 60 s schnell 13-14 km/h)\, 5 min auslaufen.\n\nDANA
+ CH:\nGYM B: OBERKÖRPER + RUMPF (ca. 50 min)\n1. Bankdrücken 4x6-8 (2 mi
+ n)\n2. Klimmzüge oder Latzug 4x6-8 (2 min)\n3. Schulterdrücken stehend 
+ KH 3x8\n4. Rudern einarmig KH 3x10 je Arm\n5. Dips 3x8-10\n6. Face Pulls 
+ 3x15\n7. Pallof Press 3x10 je Seite\n8. Hängendes Knieheben 3x10\n\nVor 
+ jeder Einheit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank las
+ sen.\nDetails: https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20261231@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:🏃 Intervalle + Sprints
+DESCRIPTION:LAUF C: INTERVALLE + SPRINTS (Trainer\, draußen!)\nAufwärme
+ n + 3 Steigerungen\, 10x (20 s schnell + 40 s gehen)\, 3-5 min Pause\, 8x
+  25 m Sprint mit 60 s Pause\, 5 min auslaufen.\n\nVor jeder Einheit 10 mi
+ n Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDetails: http
+ s://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270101@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🏋️ Ganzkörper + Athletik
+DESCRIPTION:GYM C: GANZKÖRPER + ATHLETIK (ca. 55 min)\nAufwärmen: 5 min
+  Rudergerät\n1. Skater Bounds 3x5 je Seite\n2. Holzhacken explosiv am Ka
+ belzug 3x5 je Seite\n3. Kreuzheben (Trap Bar\, sonst Langhantel) 4x4 (2-3
+  min)\n4. Step-ups mit KH 3x8 je Bein\n5. Hip Thrust 3x10\n6. Liegestütz
+ e + Kabelrudern Supersatz 3x10+10\n7. Farmer's Walk 3x30 m\n8. Copenhagen
+  Plank 2x20 s je Seite\n\nVor jeder Einheit 10 min Aufwärmen (FIFA 11+).
+  Gewicht: 2-3 Wdh. im Tank lassen.\nDetails: https://claude.ai/artifact/J
+ 5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270103@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:🏃 Grundlage 2x25' locker
+DESCRIPTION:LAUF A: GRUNDLAGE (Trainer)\n2x25 min\, dazwischen 5 min gehe
+ n. Puls 126-144 halten\, Tempo egal\, Gehpausen erlaubt.\n\nVor jeder Ein
+ heit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDet
+ ails: https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270104@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:🏋️ Beine + Sprungkraft
+DESCRIPTION:GYM A: BEINE + SPRUNGKRAFT (ca. 65 min)\nAufwärmen: 5 min Ra
+ d + Mobility\n1. Box Jumps 3x5 (90 s)\n2. Kniebeuge Langhantel 4x5 (2-3 m
+ in)\n3. Rumänisches Kreuzheben 3x8 (2 min)\n4. Bulgarian Split Squat 3x8
+  je Bein (90 s)\n5. Nordic Hamstring Curl 3x4-6 (2 min)\n6. Copenhagen Pl
+ ank 3x20 s je Seite\n7. Wadenheben einbeinig 3x12\nDanach 10 min locker a
+ uslaufen.\n\nVor jeder Einheit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3
+  Wdh. im Tank lassen.\nDetails: https://claude.ai/artifact/J5BJeTgbP3gMuL
+ UaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270105@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🏃 Intervalle 4x4' + 🏋️ Oberkörper/Rumpf
+DESCRIPTION:LAUF: 4-MIN-INTERVALLE\n10 min einlaufen\, 4x 4 min bei Puls 
+ 164-175\, je 3 min Traben\, 5 min auslaufen.\n\nDANACH:\nGYM B: OBERKÖRP
+ ER + RUMPF (ca. 50 min)\n1. Bankdrücken 4x6-8 (2 min)\n2. Klimmzüge ode
+ r Latzug 4x6-8 (2 min)\n3. Schulterdrücken stehend KH 3x8\n4. Rudern ein
+ armig KH 3x10 je Arm\n5. Dips 3x8-10\n6. Face Pulls 3x15\n7. Pallof Press
+  3x10 je Seite\n8. Hängendes Knieheben 3x10\n\nVor jeder Einheit 10 min 
+ Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDetails: https:
+ //claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270107@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🏃 Intervalle + Sprints
+DESCRIPTION:LAUF C: INTERVALLE + SPRINTS (Trainer\, draußen!)\nAufwärme
+ n + 3 Steigerungen\, 12x (20 s schnell + 40 s gehen)\, 3-5 min Pause\, 10
+ x 25 m Sprint mit 60 s Pause\, 5 min auslaufen.\n\nVor jeder Einheit 10 m
+ in Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDetails: htt
+ ps://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270108@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:🏋️ Ganzkörper + Athletik
+DESCRIPTION:GYM C: GANZKÖRPER + ATHLETIK (ca. 55 min)\nAufwärmen: 5 min
+  Rudergerät\n1. Skater Bounds 3x5 je Seite\n2. Holzhacken explosiv am Ka
+ belzug 3x5 je Seite\n3. Kreuzheben (Trap Bar\, sonst Langhantel) 4x4 (2-3
+  min)\n4. Step-ups mit KH 3x8 je Bein\n5. Hip Thrust 3x10\n6. Liegestütz
+ e + Kabelrudern Supersatz 3x10+10\n7. Farmer's Walk 3x30 m\n8. Copenhagen
+  Plank 2x20 s je Seite\n\nVor jeder Einheit 10 min Aufwärmen (FIFA 11+).
+  Gewicht: 2-3 Wdh. im Tank lassen.\nDetails: https://claude.ai/artifact/J
+ 5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270110@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:🏃 Grundlage 50' locker
+DESCRIPTION:LAUF A: GRUNDLAGE (Trainer)\n50 min am Stück. Puls 126-144 h
+ alten\, Tempo egal\, Gehpausen erlaubt.\n\nVor jeder Einheit 10 min Aufw
+ ärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDetails: https://cl
+ aude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270111@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:🏋️ Beine + Sprungkraft
+DESCRIPTION:GYM A: BEINE + SPRUNGKRAFT (ca. 65 min)\nAufwärmen: 5 min Ra
+ d + Mobility\n1. Box Jumps 3x5 (90 s)\n2. Kniebeuge Langhantel 4x5 (2-3 m
+ in)\n3. Rumänisches Kreuzheben 3x8 (2 min)\n4. Bulgarian Split Squat 3x8
+  je Bein (90 s)\n5. Nordic Hamstring Curl 3x4-6 (2 min)\n6. Copenhagen Pl
+ ank 3x20 s je Seite\n7. Wadenheben einbeinig 3x12\nDanach 10 min locker a
+ uslaufen.\n\nVor jeder Einheit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3
+  Wdh. im Tank lassen.\nDetails: https://claude.ai/artifact/J5BJeTgbP3gMuL
+ UaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270112@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:🏃 Intervalle 5x4' + 🏋️ Oberkörper/Rumpf
+DESCRIPTION:LAUF: 4-MIN-INTERVALLE\n10 min einlaufen\, 5x 4 min bei Puls 
+ 164-175\, je 3 min Traben\, 5 min auslaufen.\n\nDANACH:\nGYM B: OBERKÖRP
+ ER + RUMPF (ca. 50 min)\n1. Bankdrücken 4x6-8 (2 min)\n2. Klimmzüge ode
+ r Latzug 4x6-8 (2 min)\n3. Schulterdrücken stehend KH 3x8\n4. Rudern ein
+ armig KH 3x10 je Arm\n5. Dips 3x8-10\n6. Face Pulls 3x15\n7. Pallof Press
+  3x10 je Seite\n8. Hängendes Knieheben 3x10\n\nVor jeder Einheit 10 min 
+ Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDetails: https:
+ //claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270114@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:🏃 Intervalle + Sprints
+DESCRIPTION:LAUF C: INTERVALLE + SPRINTS (Trainer\, draußen!)\nAufwärme
+ n + 3 Steigerungen\, 12x (20 s schnell + 40 s gehen)\, 3-5 min Pause\, 10
+ x 25 m Sprint mit 60 s Pause\, 5 min auslaufen.\n\nVor jeder Einheit 10 m
+ in Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDetails: htt
+ ps://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270115@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🏋️ Ganzkörper + Athletik
+DESCRIPTION:GYM C: GANZKÖRPER + ATHLETIK (ca. 55 min)\nAufwärmen: 5 min
+  Rudergerät\n1. Skater Bounds 3x5 je Seite\n2. Holzhacken explosiv am Ka
+ belzug 3x5 je Seite\n3. Kreuzheben (Trap Bar\, sonst Langhantel) 4x4 (2-3
+  min)\n4. Step-ups mit KH 3x8 je Bein\n5. Hip Thrust 3x10\n6. Liegestütz
+ e + Kabelrudern Supersatz 3x10+10\n7. Farmer's Walk 3x30 m\n8. Copenhagen
+  Plank 2x20 s je Seite\n\nVor jeder Einheit 10 min Aufwärmen (FIFA 11+).
+  Gewicht: 2-3 Wdh. im Tank lassen.\nDetails: https://claude.ai/artifact/J
+ 5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270117@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:🏃 Grundlage 50' locker
+DESCRIPTION:LAUF A: GRUNDLAGE (Trainer)\n50 min am Stück. Puls 126-144 h
+ alten\, Tempo egal\, Gehpausen erlaubt.\n\nVor jeder Einheit 10 min Aufw
+ ärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDetails: https://cl
+ aude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270118@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:🏋️ Beine (leicht)
+DESCRIPTION:GYM A: BEINE + SPRUNGKRAFT (ca. 65 min)\nAufwärmen: 5 min Ra
+ d + Mobility\n1. Box Jumps 3x5 (90 s)\n2. Kniebeuge Langhantel 2x5 (2-3 m
+ in)\n3. Rumänisches Kreuzheben 3x8 (2 min)\n4. Bulgarian Split Squat 3x8
+  je Bein (90 s)\n5. Nordic Hamstring Curl 3x4-6 (2 min)\n6. Copenhagen Pl
+ ank 3x20 s je Seite\n7. Wadenheben einbeinig 3x12\nDanach 10 min locker a
+ uslaufen.\nNur 2 Sätze pro Übung.\n\nVor jeder Einheit 10 min Aufwärme
+ n (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDetails: https://claude.
+ ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270119@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:🏃 Tempowechsel 6x + 🏋️ Oberkörper/Rumpf (leicht)
+DESCRIPTION:LAUF B: TEMPOWECHSEL (Trainer)\n10 min einlaufen\, 6x (3 min 
+ Traben Puls 126-144 + 60 s schnell 13-14 km/h)\, 5 min auslaufen.\n\nDANA
+ CH:\nGYM B: OBERKÖRPER + RUMPF (ca. 50 min)\n1. Bankdrücken 2x6-8 (2 mi
+ n)\n2. Klimmzüge oder Latzug 2x6-8 (2 min)\n3. Schulterdrücken stehend 
+ KH 3x8\n4. Rudern einarmig KH 3x10 je Arm\n5. Dips 3x8-10\n6. Face Pulls 
+ 3x15\n7. Pallof Press 3x10 je Seite\n8. Hängendes Knieheben 3x10\nNur 2 
+ Sätze pro Übung.\n\nVor jeder Einheit 10 min Aufwärmen (FIFA 11+). Gew
+ icht: 2-3 Wdh. im Tank lassen.\nDetails: https://claude.ai/artifact/J5BJe
+ TgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270121@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🏋️ Ganzkörper (leicht)
+DESCRIPTION:GYM C: GANZKÖRPER + ATHLETIK (ca. 55 min)\nAufwärmen: 5 min
+  Rudergerät\n1. Skater Bounds 3x5 je Seite\n2. Holzhacken explosiv am Ka
+ belzug 3x5 je Seite\n3. Kreuzheben (Trap Bar\, sonst Langhantel) 2x4 (2-3
+  min)\n4. Step-ups mit KH 3x8 je Bein\n5. Hip Thrust 3x10\n6. Liegestütz
+ e + Kabelrudern Supersatz 3x10+10\n7. Farmer's Walk 3x30 m\n8. Copenhagen
+  Plank 2x20 s je Seite\nNur 2 Sätze\, nichts bis zum Limit.\n\nVor jeder
+  Einheit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\
+ nDetails: https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270122@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:🏃 Grundlage 30' + Steigerungen
+DESCRIPTION:LAUF A: GRUNDLAGE (Trainer)\n30 min + 4 Steigerungsläufe. Pu
+ ls 126-144 halten\, Tempo egal\, Gehpausen erlaubt.\n\nVor jeder Einheit 
+ 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDetails:
+  https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270123@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:⏱️ Fitnesstest (Vergleich 19.12.)
+DESCRIPTION:FITNESSTEST\nYo-Yo Intermittent Recovery Level 1 (App) oder C
+ ooper-Test (12 min max. Distanz). Ergebnis notieren.\n\nVor jeder Einheit
+  10 min Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDetails
+ : https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fussball-fitness-20270125@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:⚽ Zieltermin: fit für Fußball
+DESCRIPTION:Details: https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX\n\
+ nVor jeder Einheit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tan
+ k lassen.\nDetails: https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
