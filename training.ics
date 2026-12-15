@@ -4,35 +4,29 @@ PRODID:-//Sport//Trainingsplan//DE
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Training
 BEGIN:VEVENT
+UID:fussball-fitness-20261216@sport-plan
+DTSTAMP:20261215T190000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:🏃 Grundlage 2x20' locker
+DESCRIPTION:LAUF A: GRUNDLAGE (Trainer)\n2x20 min\, dazwischen 5 min gehe
+ n. Puls 126-144 halten\, Tempo egal\, Gehpausen erlaubt.\n\nVor jeder Ein
+ heit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDet
+ ails: https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fussball-fitness-20261217@sport-plan
 DTSTAMP:20261215T190000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:🏋️ Beine + Sprungkraft
-DESCRIPTION:GYM A: BEINE + SPRUNGKRAFT (ca. 65 min)\nAufwärmen: 5 min Ra
- d + Mobility\n1. Box Jumps 3x5 (90 s)\n2. Kniebeuge Langhantel 3x5 (2-3 m
- in)\n3. Rumänisches Kreuzheben 3x8 (2 min)\n4. Bulgarian Split Squat 3x8
-  je Bein (90 s)\n5. Nordic Hamstring Curl 3x4-6 (2 min)\n6. Copenhagen Pl
- ank 3x20 s je Seite\n7. Wadenheben einbeinig 3x12\nDanach 10 min locker a
- uslaufen.\n\nVor jeder Einheit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3
-  Wdh. im Tank lassen.\nDetails: https://claude.ai/artifact/J5BJeTgbP3gMuL
- UaXLGTBX
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fussball-fitness-20261218@sport-plan
-DTSTAMP:20261215T190000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:🏃 Grundlage 2x20' + 🏋️ Oberkörper/Rumpf
-DESCRIPTION:LAUF A: GRUNDLAGE (Trainer)\n2x20 min\, dazwischen 5 min gehe
- n. Puls 126-144 halten\, Tempo egal\, Gehpausen erlaubt.\n\nDANACH:\nGYM 
- B: OBERKÖRPER + RUMPF (ca. 50 min)\n1. Bankdrücken 3x6-8 (2 min)\n2. Kl
- immzüge oder Latzug 3x6-8 (2 min)\n3. Schulterdrücken stehend KH 3x8\n4
- . Rudern einarmig KH 3x10 je Arm\n5. Dips 3x8-10\n6. Face Pulls 3x15\n7. 
- Pallof Press 3x10 je Seite\n8. Hängendes Knieheben 3x10\n\nVor jeder Ein
- heit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tank lassen.\nDet
- ails: https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
+SUMMARY:🏋️ Oberkörper/Rumpf
+DESCRIPTION:GYM B: OBERKÖRPER + RUMPF (ca. 50 min)\n1. Bankdrücken 3x6-
+ 8 (2 min)\n2. Klimmzüge oder Latzug 3x6-8 (2 min)\n3. Schulterdrücken s
+ tehend KH 3x8\n4. Rudern einarmig KH 3x10 je Arm\n5. Dips 3x8-10\n6. Face
+  Pulls 3x15\n7. Pallof Press 3x10 je Seite\n8. Hängendes Knieheben 3x10\
+ n\nVor jeder Einheit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im T
+ ank lassen.\nDetails: https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
