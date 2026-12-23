@@ -3,6 +3,23 @@ VERSION:2.0
 PRODID:-//Sport//Trainingsplan//DE
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Training
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:fussball-fitness-20261216@sport-plan
 DTSTAMP:20261215T190000Z
@@ -363,14 +380,219 @@ DESCRIPTION:FITNESSTEST\nYo-Yo Intermittent Recovery Level 1 (App) oder C
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fussball-fitness-20270125@sport-plan
-DTSTAMP:20261215T190000Z
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
+UID:team-20270125T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270125T183000
+DTEND;TZID=Europe/Vienna:20270125T200000
 SUMMARY:⚽ Trainingsstart Mannschaft
-DESCRIPTION:Details: https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX\n\
- nVor jeder Einheit 10 min Aufwärmen (FIFA 11+). Gewicht: 2-3 Wdh. im Tan
- k lassen.\nDetails: https://claude.ai/artifact/J5BJeTgbP3gMuLUaXLGTBX
-TRANSP:TRANSPARENT
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270126T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270126T183000
+DTEND;TZID=Europe/Vienna:20270126T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270128T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270128T183000
+DTEND;TZID=Europe/Vienna:20270128T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270201T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270201T183000
+DTEND;TZID=Europe/Vienna:20270201T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270202T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270202T183000
+DTEND;TZID=Europe/Vienna:20270202T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270204T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270204T183000
+DTEND;TZID=Europe/Vienna:20270204T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270208T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270208T183000
+DTEND;TZID=Europe/Vienna:20270208T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270210T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270210T183000
+DTEND;TZID=Europe/Vienna:20270210T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270211T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270211T183000
+DTEND;TZID=Europe/Vienna:20270211T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270215T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270215T183000
+DTEND;TZID=Europe/Vienna:20270215T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270216T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270216T183000
+DTEND;TZID=Europe/Vienna:20270216T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270218T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270218T183000
+DTEND;TZID=Europe/Vienna:20270218T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270222T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270222T183000
+DTEND;TZID=Europe/Vienna:20270222T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270223T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270223T183000
+DTEND;TZID=Europe/Vienna:20270223T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270225T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270225T183000
+DTEND;TZID=Europe/Vienna:20270225T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270301T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270301T183000
+DTEND;TZID=Europe/Vienna:20270301T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270302T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270302T183000
+DTEND;TZID=Europe/Vienna:20270302T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270304T1830@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270304T183000
+DTEND;TZID=Europe/Vienna:20270304T200000
+SUMMARY:⚽ Mannschaftstraining
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270206T1500@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270206T150000
+DTEND;TZID=Europe/Vienna:20270206T170000
+SUMMARY:⚽ Testspiel (auswärts)
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270213T0900@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270213T090000
+DTEND;TZID=Europe/Vienna:20270213T100000
+SUMMARY:⚽ Teambesprechung mit Frühstück
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270213T1400@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270213T140000
+DTEND;TZID=Europe/Vienna:20270213T160000
+SUMMARY:⚽ Testspiel
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270220T1400@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270220T140000
+DTEND;TZID=Europe/Vienna:20270220T160000
+SUMMARY:⚽ Testspiel
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270227T1400@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270227T140000
+DTEND;TZID=Europe/Vienna:20270227T160000
+SUMMARY:⚽ Testspiel
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
+END:VEVENT
+BEGIN:VEVENT
+UID:team-20270306T1400@sport-plan
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=Europe/Vienna:20270306T140000
+DTEND;TZID=Europe/Vienna:20270306T160000
+SUMMARY:⚽ Testspiel
+DESCRIPTION:Vereinstermin (voraussichtlich\, Änderungen möglich). Endze
+ it geschätzt.
 END:VEVENT
 END:VCALENDAR
